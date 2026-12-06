@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dean's Portfolio</title>
+   <link rel="stylesheet" href="style.css">
+   <script src="https://kit.fontawesome.com/e8f2d8ef91.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="Logo Name.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>Freelancer/ Virtual Assistant</p>
+            <h1>Hi, I'm <span>Deanmark</span><br>From Philippines</h1>
+        </div>
+    </div>
+</div>
+<!-- ---------- about ---------- -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="Hero 2.png">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About me</h1>
+                <p>Hi, I’m Deanmark, a passionate virtual assistant who is eager 
+                to help others in this modern technology world. Through my 
+                experience, I assist others who are in need with creating 
+                content or in businesses such as editing videos, creating 
+                graphic design images and developing a website. 
+                As an experienced freelancer, I make simple examples of
+                my edits like social media posts, graphic designs and websites
+                using coding.</p>  
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div> 
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Video Editing</span><br>Content Social Media Editor</li>
+                        <li><span>Graphic Design</span><br>Social Media Designing</li>
+                        <li><span>Web Development</span><br>Websites/Webpage Development</li>
+                    </ul>
+                </div> 
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2022 - 2023</span><br>Grade 10 JHS: Bayle sa Kalye(Street Dance) 1st place - District</li>
+                        <li><span>2022 - 2023</span><br>Grade 10 JHS: Bayle sa Kalye(Street Dance) 1st place - Congressional District</li>
+                        <li><span>2022 - 2023</span><br>Grade 10 JHS: Bayle sa Kalye(Street Dance) 4th place - Division</li>
+                        <li><span>2023 - 2024</span><br>Grade 11 SHS: Faith Astra Battle Participant</li>
+                        <li><span>2024 - 2025</span><br>Grade 12 SHS: With Honor</li>
+                        <li><span>2024 - 2025</span><br>Grade 12 SHS: Faith Astra Battle Participant</li>
+                        <li><span>2025 - 2026</span><br>Classroom Officer - Vice President</li>
+                        <li><span>2025 - 2026</span><br>Dean's lister: 1st Year - 1st Semester</li>
+                        <li><span>2025 - 2026</span><br>National Arts Month: Contemporary Dance - 2nd Placer</li>
+                        <li><span>2025 - 2026</span><br>Wired to Success Seminar</li>
+                        <li><span>2025 - 2026</span><br>Python Essential 1 - Badge in Credly</li>
+                    </ul>
+                </div> 
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2026 - Current</span><br>Batangas State University Jplpc-Malvar Campus (BSU) </li>
+                        <li><span>2023 - 2025</span><br>St. John Academy Of Visual And Performing Arts Inc. (STEM Strand)</li>
+                        <li><span>2019 - 2023</span><br>Malvar School Of Arts And Trade (MSAT) </li>
+                    </ul>
+                </div> 
+            </div>
+         </div>
+    </div>
+</div>
+<!-- ---------- services ---------- -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div> 
+               <i class="fa-solid fa-video"></i> 
+                <h2>Video Editing</h2>
+                <p>Creating engaging and professional video content for 
+                social media platforms like Facebook, Instagram Reels, and YouTube Shorts.</p>
+                <a href="#">learn more</a>
+            </div>
+            <div> 
+                <i class="fa-solid fa-picture-in-picture"></i>
+                <h2>Graphic Designing</h2>
+                <p>Creating eye-catching and professional graphic designs for social media,
+                 business branding, and promotional materials.</p>
+                <a href="#">learn more</a>
+        </div>    
+            <div> 
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Development</h2>
+                <p>Developing responsive and user-friendly websites for businesses
+                 and individuals.</p>
+                <a href="#">learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ---------- portfolio ---------- -->
+
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="Work-1.png">
+                <div class="layer">
+                    <h3>Video Editing</h3>
+                    <p>Editing video content on social media, e.g., 
+                    Facebook Videos, Reels, and YouTube Shorts. </p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+              <div class="work">
+                <img src="Work-2.jpg">
+                <div class="layer">
+                    <h3>Graphic Designing</h3>
+                    <p>Designing and editing photos with a special blend 
+                    on it that will amaze the customers' eyes, like in business and Cartolina.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+              <div class="work">
+                <img src="Work-3.jpg">
+                <div class="layer">
+                    <h3>Web Development</h3>
+                    <p>Creating websites for businesses that can be ordered with 
+                    complete details in it.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+</div>
+
+<!-- ---------- contact ---------- -->
+<div id="contact">
+    <div class="container">
+        <div class ="row"> 
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>deanmarkvillapandobilo@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i>+63 963 208 0957</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/deanmark.villapando"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.tiktok.com/@deanmarkb?lang=en"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/dnmk_vlpnd/"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/deanmark-villapando-a324443b8/"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="Dean's Resume.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name ="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>   
+        </div>   
+    <div>
+    <div class="copyright">
+        <p>Copyright © Kevin. Made with <i class="fa-solid fa-heart"></i> By Deanmark. </p>
+    </div>           
+</div>        
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+</script>
+
+<script>
+    var sidemenu = document.getElementById("sidemenu")
+
+    function openmenu(){
+        sidemenu.style.right = "0";
+    }
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+
+</script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbxe1XRwDBILJjH0Gb9hmlB69-nw1pbvCeYx4Xu6uCw2uVqR3gSGfGLaJJt1dkOIRWN6WA/exec';
+  const form = document.forms['submit-to-google-sheet'];
+  const msg = document.getElementById("msg");
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message Sent Successfully!";
+        setTimeout(function(){
+            msg.innerHTML = "";
+        }, 5000);
+        form.reset();
+      })
+      .catch(error => console.error('Error!', error.message));
+  });
+</script>
+</body>
+</html>
